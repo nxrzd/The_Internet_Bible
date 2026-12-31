@@ -231,6 +231,7 @@ My curated collection of cybersecurity, OSINT, reconnaissance, privacy, threat i
 | **NotebookLM** | https://notebooklm.google.com/ | Turn your own documents into study guides and notes. |
 | **Wolfram Alpha** | https://wolframalpha.com/ | Computational engine for solving complex math and data problems. |
 | **PDF Drive** | https://pdfdrive.com/ | Search engine for free PDF ebooks and documents. |
+| **ManyCopies** | https://manycopies.org/ | Anna's Archive Mirror (Early 2027) |
  
 ---
  
